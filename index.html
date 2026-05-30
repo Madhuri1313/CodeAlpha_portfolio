@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhuri | Portfolio - CSE Student & Web Developer</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Portfolio of Madhuri - Computer Science Student, Web Developer, and Problem Solver">
+    <meta name="keywords" content="portfolio, developer, CSE, web development">
+    <meta name="author" content="Madhuri">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+        </div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particles" id="particlesContainer"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-text">My</span>
+                    <span class="logo-dot">Portfolio</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#resume" class="nav-link" data-section="resume">Resume</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+
+            <div class="nav-controls">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- Hamburger Menu -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Progress Bar -->
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </nav>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Hi, I'm <span class="highlight">Madhuri</span></h1>
+                    <p class="hero-subtitle">
+                        I'm a <span class="typing-effect" id="typingEffect"></span>
+                    </p>
+                    <p class="hero-description">
+                        Passionate about crafting elegant solutions to complex problems. Specializing in web development, algorithms, and building interactive experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary" id="resumeBtn">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="avatar-circle">
+                        <img src="image/me1.jpeg" alt="Madhuri" class="avatar">
+                    </div>
+                    <div class="floating-shapes">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <p class="section-subtitle">Get to know me better</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">
+                            I'm a Computer Science student with a passion for web development and problem-solving. With a strong foundation in algorithms and data structures, I love building user-friendly applications that make a difference.
+                        </p>
+
+                        <div class="about-info">
+                            <div class="info-item">
+                                <h3>📚 Education</h3>
+                                <p>B.Tech in Computer Science & Engineering</p>
+                                <small>Expected Graduation: 2028</small>
+                            </div>
+
+                            <div class="info-item">
+                                <h3>🎯 Career Goals</h3>
+                                <p>To become a full-stack developer and create impactful web solutions</p>
+                            </div>
+
+                            <div class="info-item">
+                                <h3>💡 Interests</h3>
+                                <p>Web Development, DSA, AI/ML, Cloud Computing, Open Source</p>
+                            </div>
+                        </div>
+
+                        <div class="about-stats">
+                            <div class="stat">
+                                <h4 class="stat-number" data-target="5">0</h4>
+                                <p>Projects Completed</p>
+                            </div>
+                            <div class="stat">
+                                <h4 class="stat-number" data-target="50">0</h4>
+                                <p>Problems Solved</p>
+                            </div>
+                            <div class="stat">
+                                <h4 class="stat-number" data-target="7">0</h4>
+                                <p>Skills Mastered</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-image">
+                        <img src="image/me2.jpg" alt="About" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+                    <p class="section-subtitle">Technologies and tools I work with</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill Card 1 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3>HTML5</h3>
+                        <p>Semantic markup and structure</p>
+                        
+                    </div>
+
+                    <!-- Skill Card 2 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3>CSS3</h3>
+                        <p>Responsive design & animations</p>
+                        
+                    </div>
+
+                    <!-- Skill Card 3 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Vanilla JS & DOM manipulation</p>
+                        
+                    </div>
+
+                    <!-- Skill Card 4 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>C,C++ and Python</h3>
+                        <p>Competitive programming & DSA</p>
+                      
+                    </div>
+
+                    <!-- Skill Card 5 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>SQL</h3>
+                        <p>Database design & queries</p>
+                       
+                    </div>
+
+                    <!-- Skill Card 6 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h3>Git & GitHub</h3>
+                        <p>Version control & collaboration</p>
+                        
+                    </div>
+
+                    <!-- Skill Card 7 -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3>DSA</h3>
+                        <p>Data Structures & Algorithms</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+                    <p class="section-subtitle">My recent work and creations</p>
+                </div>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="app">Applications</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="app">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Calculator+App" alt="Calculator App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-btn" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com" class="project-btn" target="_blank" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Advanced Calculator App</h3>
+                            <p>A fully functional calculator with keyboard support, and a modern dark theme.</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Image+Gallery" alt="Image Gallery">
+                            <div class="project-overlay">
+                                <a href="#" class="project-btn" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com" class="project-btn" target="_blank" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Image Gallery</h3>
+                            <p>Responsive image gallery with lightbox, lazy loading, filtering, and smooth animations.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card" data-category="design">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Portfolio+Website" alt="Portfolio">
+                            <div class="project-overlay">
+                                <a href="#" class="project-btn" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com" class="project-btn" target="_blank" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Portfolio Website</h3>
+                            <p>Modern personal portfolio with animations, dark mode, and responsive design for all devices.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card" data-category="app">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250?text=Todo+App" alt="Todo App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-btn" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com" class="project-btn" target="_blank" title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Student Task  Manager</h3>
+                            <p>Task management app with categories, priorities, local storage persistence, and beautiful UI.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>JavaScript</span>
+                                
+                                <span>CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section class="resume" id="resume">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My <span class="highlight">Resume</span></h2>
+                    <p class="section-subtitle">Education, experience, and certifications</p>
+                </div>
+
+                <div class="resume-content">
+                    <!-- Resume Preview -->
+                    <div class="resume-preview">
+                        <div class="resume-card">
+                            <i class="fas fa-file-pdf"></i>
+                            <h3>Resume Download</h3>
+                            <p>Get my complete resume in PDF format</p>
+                            <a href="#" class="btn btn-primary" download="Madhuri_Resume.pdf">
+                                <i class="fas fa-download"></i> Download PDF
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Timeline -->
+                    <div class="resume-timeline">
+                        <!-- Education -->
+                        <div class="timeline-section">
+                            <h3 class="timeline-title">
+                                <i class="fas fa-graduation-cap"></i> Education
+                            </h3>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>B.Tech in Computer Science & Engineering</h4>
+                                    <p class="timeline-date">2024 - 2028</p>
+                                    <p class="timeline-description">MVGR college of Engineering | CGPA: 8.9/10</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Higher Secondary Education (12th)</h4>
+                                    <p class="timeline-date">2022 - 2024</p>
+                                    <p class="timeline-description">SVR junior college | Percentage: 97%</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Certifications -->
+                        <div class="timeline-section">
+                            <h3 class="timeline-title">
+                                <i class="fas fa-certificate"></i> Certifications
+                            </h3>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>AWS cloud foundations</h4>
+                                    <p class="timeline-date">2024</p>
+                                    <p class="timeline-description">AWS | cloud foundations </p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Data Structures & Algorithms</h4>
+                                    <p class="timeline-date">2025</p>
+                                    <p class="timeline-description"> C++ & Problem Solving</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>C and Python essentials </h4>
+                                    <p class="timeline-date">2026</p>
+                                    <p class="timeline-description">CISCO | C/Python essentials</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Experience -->
+                        <div class="timeline-section">
+                            <h3 class="timeline-title">
+                                <i class="fas fa-briefcase"></i> Experience
+                            </h3>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Web Development Intern</h4>
+                                    <p class="timeline-date">June 2025</p>
+                                    <p class="timeline-description">CodeAlpha | Frontend Development</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Full Stack Development Intern</h4>
+                                    <p class="timeline-date">June 2026- Present</p>
+                                    <p class="timeline-description">FutureInterns | Multiple Projects</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                    <p class="section-subtitle">Let's connect and create something amazing</p>
+                </div>
+
+                <div class="contact-content">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" class="form-input" id="nameInput" required>
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" class="form-input" id="emailInput" required>
+                                <span class="form-error" id="emailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" class="form-input" id="subjectInput" required>
+                                <span class="form-error" id="subjectError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" class="form-input form-textarea" id="messageInput" rows="6" required></textarea>
+                                <span class="form-error" id="messageError"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                            <p class="form-success" id="formSuccess"></p>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:your.email@example.com">madhurishankar910@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <a href="tel:+919876543210">+91 6300283224</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>VZM, AP , India</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="contact-socials">
+                            <h4>Follow Me</h4>
+                            <div class="social-links-large">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madhuri</h3>
+                    <p>CSE Student | Web Developer | Problem Solver</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <div class="footer-socials">
+                        <a href="https://github.com/Madhuri1313" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/madhuri-darapureddy/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Madhuri. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
